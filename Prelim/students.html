@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Students</title>
+  <style>
+    :root {
+      --blue: #007bff;
+      --green: #28a745;
+      --red: #dc3545;
+      --gray: #f8f9fa;
+      --text-dark: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+    
+      background-color: var(--gray);
+      color: var(--text-dark);
+    }
+
+    header {
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header h1 {
+      font-size: 20px;
+    
+    }
+
+    nav a {
+   
+    
+    }
+
+    .search-bar input {
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    .container {
+      max-width: 1200px;
+
+      padding: 0 20px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card h3 {
+      font-size: 36px;
+    
+    }
+
+    .card p {
+    }
+
+    .card .icon {
+      font-size: 25px;
+      float: right;
+      color: #ccc;
+    }
+
+    .card.blue .icon { color: var(--blue); }
+    .card.green .icon { color: var(--green); }
+    .card.red .icon { color: var(--red); }
+
+    .card.blue h3 { color: var(--blue); }
+    .card.green h3 { color: var(--green); }
+    .card.red h3 { color: var(--red); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    tr:hover {
+      background-color: #f9f9f9;
+    }
+
+    .status {
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .present {
+      background-color: var(--green);
+      color: white;
+    }
+
+    .absent {
+      background-color: var(--red);
+      color: white;
+    }
+
+    .departments {
+      text-align: center;
+      
+    }
+
+    .departments img {
+      width: 180px;
+      
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>{Group 4.}</h1>
+  <nav>
+    <a href=''>Students</a>
+    <a href=''>Attendance</a>
+    <a href=''>Form</a>
+  </nav>
+  <div class="search-bar">
+    <input type="text" placeholder="Search..." />
+  </div>
+</header>
+
+<div class="container">
+  <div class="cards">
+    <div class="card blue">
+      <span class="icon">👨‍🎓</span>
+      <h3>10</h3>
+      <p>Total Students</p>
+    </div>
+    <div class="card green">
+      <span class="icon">✅</span>
+      <h3>3</h3>
+      <p>Total Present</p>
+    </div>
+    <div class="card red">
+      <span class="icon">❌</span>
+      <h3>4</h3>
+      <p>Total Absent</p>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No.</th>
+        <th>Student No.</th>
+        <th>Name</th>
+        <th>Status</th>
+        <th>Gender</th>
+        <th>Civil Status</th>
+        <th>Nationality</th>
+        <th>Date of Birth</th>
+        <th>Place of Birth</th>
+        <th>Address</th>
+        <th>Religion</th>
+        <th>Contact No.</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>STU2025001</td><td>John Doe</td><td><span class="status absent">Absent</span></td><td>Male</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>2</td><td>STU2025002</td><td>Jane Smith</td><td><span class="status absent">Absent</span></td><td>Female</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>3</td><td>STU2025003</td><td>Michael Brown</td><td><span class="status absent">Absent</span></td><td>Male</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>4</td><td>STU2025004</td><td>Emily Davis</td><td><span class="status absent">Absent</span></td><td>Female</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>5</td><td>STU2025005</td><td>Chris Johnson</td><td><span class="status present">Present</span></td><td>Male</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>6</td><td>STU2025006</td><td>Sarah Lee</td><td><span class="status absent">Absent</span></td><td>Female</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>7</td><td>STU2025007</td><td>David Clark</td><td><span class="status present">Present</span></td><td>Male</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>8</td><td>STU2025008</td><td>Laura Wilson</td><td><span class="status present">Present</span></td><td>Female</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>9</td><td>STU2025009</td><td>Ryan Martinez</td><td><span class="status present">Present</span></td><td>Male</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+      <tr><td>10</td><td>STU2025010</td><td>Alice Taylor</td><td><span class="status absent">Absent</span></td><td>Female</td><td>Single</td><td>Filipino</td><td>Jan 1, 2000</td><td>Street, Barangay, City, Province</td><td>Street, Barangay, City, Province, Zip Code, Philippines</td><td>Roman Catholic</td><td>09123456789</td><td>sample@gmail.com</td></tr>
+    </tbody>
+  </table>
+
+  <div class="departments">
+    <h2>Departments</h2>
+    <img src="" alt="Department Logo" />
+    </div>
+    </div>
+</body>
+</html>
